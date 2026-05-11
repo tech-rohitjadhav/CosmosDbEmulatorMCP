@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "cosmos-db-emulator": {
+      "command": "docker",
+      "args": [
+        "run",
+        "--rm",
+        "-i",
+        "-e",
+        "COSMOS_ENDPOINT=https://host.docker.internal:8081",
+        "rajadhav/cosmos-db-emulator-mcp:latest"
+      ]
+    }
+  }
+}

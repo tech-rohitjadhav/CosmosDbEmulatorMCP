@@ -1,0 +1,11 @@
+node_modules
+coverage
+tests
+.git
+.vscode
+.github
+_.log
+.env
+.env._
+docs \*_/_.md
+!README.md
